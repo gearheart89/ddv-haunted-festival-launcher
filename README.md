@@ -30,10 +30,7 @@ See you in the Valley!
 
 # Haunted Festival Launcher
 
-**v1.0.0 â€” Steam/Windows x64**
-
-The initial release is marked **prerelease** while the remaining live checks
-listed below are completed.
+**v1.0.0 — Steam/Windows x64**
 
 [Download the release](https://github.com/gearheart89/ddv-haunted-festival-launcher/releases/tag/v1.0.0)
 and extract `HauntedFestivalLauncher-v1.0.0-win-x64.zip`, or download the
@@ -168,9 +165,11 @@ intentional game exit during compatibility checking was detected and the
 launcher automatically closed after its countdown.
 
 The player has confirmed travel through the portal and credit for the Star Path
-visit objective. Return travel and the **Restart DDV** button still need live
-validation. Until those tests succeed, do not describe this as a fully validated
-release for sharing.
+visit objective. On December 2, 2026, the player also confirmed completion of
+return travel, repeated well fading, entering/leaving buildings, returning to
+the Main Valley, launcher closing, DDV exit detection, and the **Restart DDV**
+button with the well workaround attached. These are user-verified manual checks
+in addition to the recorded observations and automated tests above.
 
 The launcher validates build compatibility; this cannot guarantee that all
 festival gameplay or quest interactions are safe. This utility is for

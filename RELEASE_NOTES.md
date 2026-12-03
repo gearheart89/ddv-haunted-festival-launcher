@@ -20,10 +20,15 @@ Download and extract `HauntedFestivalLauncher-v1.0.0-win-x64.zip`, then run
 contains checksums for the executable and ZIP. The standalone executable is
 also attached separately; full license notices are in the ZIP and repository.
 
-This initial release is marked **prerelease**: portal travel and Star Path
-credit, fresh Steam startup, compatibility checks, and the packaged well fix
-have been tested. Return travel, broader well reload/location checks, and the
-restart button still need further live validation. See the README for details.
+Portal travel and Star Path credit, fresh Steam startup, compatibility checks,
+and the packaged well fix have been tested. On December 2, 2026, the user also
+confirmed return travel, repeated fading and building/location transitions,
+launcher closing, DDV exit detection, and the restart button. The release has
+been promoted from prerelease following that confirmation.
+
+The documentation and ZIP were updated to record the completed manual checks.
+The executable is unchanged (SHA-256
+`7b939bd8db725751936fe249dcd9756828781c4f2cf73cebd35ecf2acb42e113`).
 
 For another storefront/platform or an unsupported build, use the
 [version request form](https://github.com/gearheart89/ddv-haunted-festival-launcher/issues/new?template=unsupported-version.yml).
