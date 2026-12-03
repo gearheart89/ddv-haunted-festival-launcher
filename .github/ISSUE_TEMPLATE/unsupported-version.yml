@@ -1,0 +1,42 @@
+name: Unsupported version or storefront request
+description: Request investigation of another game build, storefront, or platform.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The current executable supports only the exact Steam/Windows build listed in the README. This form requests investigation; it does not bypass the compatibility check or guarantee support. The December 10, 2026 cutoff still applies.
+  - type: dropdown
+    id: storefront
+    attributes:
+      label: Storefront or edition
+      options:
+        - Epic Games Store
+        - Microsoft Store / Xbox app on Windows
+        - Mac App Store
+        - Apple Arcade
+        - Steam with a different build
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and version
+      placeholder: Windows 11 x64, macOS version, etc.
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Full game build
+      description: Copy FullVersion.txt if available. Otherwise state where you found the version.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Request details
+      description: Include the exact refusal message, if you ran the launcher. Do not upload game files, save files, or account credentials.
+    validations:
+      required: true

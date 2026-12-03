@@ -1,0 +1,25 @@
+Third-party notices for Haunted Festival Launcher v1.0.0
+
+The launcher's own source code is MIT licensed. Bundled third-party components
+retain their respective licenses. Full license texts are in third_party/.
+
+Python 3.14.5 — Python Software Foundation license and included notices.
+  third_party/PYTHON-LICENSE.txt
+  https://www.python.org/
+
+Frida 17.18.0 — wxWindows Library Licence, Version 3.1.
+  third_party/FRIDA-COPYING.txt
+  third_party/LGPL-2.0-or-later.txt (license referenced by the wxWindows terms)
+  https://frida.re/
+
+PyInstaller 6.22.3 — GNU GPL v2 or later with the bootloader exception included
+in its license text. PyInstaller builds the executable and supplies its loader.
+  third_party/PYINSTALLER-COPYING.txt
+  https://pyinstaller.org/
+
+Tcl/Tk 8.6 — Tcl/Tk notices reproduced from the distributed runtime.
+  third_party/TK-LICENSE.txt
+  https://www.tcl-lang.org/
+
+This repository does not include Disney or Gameloft game assets or save files.
+The game compatibility manifest contains file names, lengths and hashes only.

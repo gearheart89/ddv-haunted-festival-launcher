@@ -1,0 +1,50 @@
+name: Launcher bug report
+description: Report a problem with the supported launcher build.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Item spawning is not restored by this launcher. For a different storefront, platform, or game build, please use the unsupported-version request form instead.
+  - type: input
+    id: launcher-version
+    attributes:
+      label: Launcher version
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: DDV build and storefront
+      description: Copy FullVersion.txt from the game folder and state the storefront.
+      placeholder: Steam — releases_1.26ex-v1.26.2-6-g77de7caf1acf-incremental-22
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where does the problem occur?
+      options:
+        - Welcome or acknowledgement
+        - Compatibility scan
+        - Starting or detecting DDV
+        - Festival access
+        - Festival well visibility
+        - Closing or restarting
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include the steps, what you expected, and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Relevant diagnostics
+      description: Paste the relevant excerpt from %LOCALAPPDATA%\DDVFestivalLauncher\launcher.log. Omit personal account information. No save files or game files are needed.
+      render: text
